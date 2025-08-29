@@ -1,0 +1,90 @@
+2025-08-29 19:29:40,683 WARNING ALERT: zone Z1 predicted crowd_count=126.0 at 2025-08-29 02:00:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,684 WARNING ALERT: zone Z1 predicted crowd_count=126.1 at 2025-08-29 02:01:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,684 WARNING ALERT: zone Z1 predicted crowd_count=126.2 at 2025-08-29 02:02:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,684 WARNING ALERT: zone Z1 predicted crowd_count=126.3 at 2025-08-29 02:03:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,684 WARNING ALERT: zone Z1 predicted crowd_count=126.3 at 2025-08-29 02:04:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,685 WARNING ALERT: zone Z1 predicted crowd_count=126.4 at 2025-08-29 02:05:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,685 INFO Zone Z1: predictions for next 6 steps: [126.0360149197805, 126.14821362527242, 126.20504644164836, 126.2586945041201, 126.31460720289053, 126.3699961968907]
+2025-08-29 19:29:40,690 WARNING ALERT: zone Z2 predicted crowd_count=119.4 at 2025-08-29 02:00:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,691 WARNING ALERT: zone Z2 predicted crowd_count=119.8 at 2025-08-29 02:01:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,691 WARNING ALERT: zone Z2 predicted crowd_count=120.2 at 2025-08-29 02:02:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,691 WARNING ALERT: zone Z2 predicted crowd_count=120.6 at 2025-08-29 02:03:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,691 WARNING ALERT: zone Z2 predicted crowd_count=121.0 at 2025-08-29 02:04:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,692 WARNING ALERT: zone Z2 predicted crowd_count=121.4 at 2025-08-29 02:05:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,692 INFO Zone Z2: predictions for next 6 steps: [119.41815298411102, 119.82745562221153, 120.24372247387727, 120.64304974873437, 121.02655205683648, 121.3935411249439]
+2025-08-29 19:29:40,696 WARNING ALERT: zone Z3 predicted crowd_count=114.7 at 2025-08-29 02:00:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,696 WARNING ALERT: zone Z3 predicted crowd_count=114.5 at 2025-08-29 02:01:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,697 WARNING ALERT: zone Z3 predicted crowd_count=114.4 at 2025-08-29 02:02:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,697 WARNING ALERT: zone Z3 predicted crowd_count=114.3 at 2025-08-29 02:03:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,697 WARNING ALERT: zone Z3 predicted crowd_count=114.1 at 2025-08-29 02:04:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,697 WARNING ALERT: zone Z3 predicted crowd_count=114.0 at 2025-08-29 02:05:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:29:40,697 INFO Zone Z3: predictions for next 6 steps: [114.6601025228707, 114.51844924087774, 114.37603306506094, 114.25217426971281, 114.1334843739877, 114.01985739124831]
+2025-08-29 19:39:54,727 WARNING ALERT: zone Z1 predicted crowd_count=126.0 at 2025-08-29 02:00:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:54,728 WARNING ALERT: zone Z1 predicted crowd_count=126.1 at 2025-08-29 02:01:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:54,728 WARNING ALERT: zone Z1 predicted crowd_count=126.2 at 2025-08-29 02:02:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:54,729 WARNING ALERT: zone Z1 predicted crowd_count=126.3 at 2025-08-29 02:03:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:54,729 WARNING ALERT: zone Z1 predicted crowd_count=126.3 at 2025-08-29 02:04:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:54,730 WARNING ALERT: zone Z1 predicted crowd_count=126.4 at 2025-08-29 02:05:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:54,730 INFO Zone Z1: predictions for next 6 steps: [126.0360149197805, 126.14821362527242, 126.20504644164836, 126.2586945041201, 126.31460720289053, 126.3699961968907]
+2025-08-29 19:39:55,526 WARNING ALERT: zone Z2 predicted crowd_count=119.4 at 2025-08-29 02:00:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,526 WARNING ALERT: zone Z2 predicted crowd_count=119.8 at 2025-08-29 02:01:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,527 WARNING ALERT: zone Z2 predicted crowd_count=120.2 at 2025-08-29 02:02:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,527 WARNING ALERT: zone Z2 predicted crowd_count=120.6 at 2025-08-29 02:03:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,527 WARNING ALERT: zone Z2 predicted crowd_count=121.0 at 2025-08-29 02:04:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,527 WARNING ALERT: zone Z2 predicted crowd_count=121.4 at 2025-08-29 02:05:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,527 INFO Zone Z2: predictions for next 6 steps: [119.41815298411102, 119.82745562221153, 120.24372247387727, 120.64304974873437, 121.02655205683648, 121.3935411249439]
+2025-08-29 19:39:55,711 WARNING ALERT: zone Z3 predicted crowd_count=114.7 at 2025-08-29 02:00:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,712 WARNING ALERT: zone Z3 predicted crowd_count=114.5 at 2025-08-29 02:01:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,712 WARNING ALERT: zone Z3 predicted crowd_count=114.4 at 2025-08-29 02:02:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,712 WARNING ALERT: zone Z3 predicted crowd_count=114.3 at 2025-08-29 02:03:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,712 WARNING ALERT: zone Z3 predicted crowd_count=114.1 at 2025-08-29 02:04:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,713 WARNING ALERT: zone Z3 predicted crowd_count=114.0 at 2025-08-29 02:05:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 19:39:55,713 INFO Zone Z3: predictions for next 6 steps: [114.6601025228707, 114.51844924087774, 114.37603306506094, 114.25217426971281, 114.1334843739877, 114.01985739124831]
+2025-08-29 19:39:55,926 INFO Exported predictions to crowd_predictions.csv
+2025-08-29 20:03:32,253 WARNING ALERT: zone Z1 predicted crowd_count=126.0 at 2025-08-29 02:00:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,254 WARNING ALERT: zone Z1 predicted crowd_count=126.1 at 2025-08-29 02:01:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,254 WARNING ALERT: zone Z1 predicted crowd_count=126.2 at 2025-08-29 02:02:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,254 WARNING ALERT: zone Z1 predicted crowd_count=126.3 at 2025-08-29 02:03:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,254 WARNING ALERT: zone Z1 predicted crowd_count=126.3 at 2025-08-29 02:04:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,255 WARNING ALERT: zone Z1 predicted crowd_count=126.4 at 2025-08-29 02:05:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,255 INFO Zone Z1: predictions for next 6 steps: [126.0360149197805, 126.14821362527242, 126.20504644164836, 126.2586945041201, 126.31460720289053, 126.3699961968907]
+2025-08-29 20:03:32,255 INFO Failed generating plot for zone Z1: plot_predictions() got an unexpected keyword argument 'threshold_override'
+2025-08-29 20:03:32,260 WARNING ALERT: zone Z2 predicted crowd_count=119.4 at 2025-08-29 02:00:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,260 WARNING ALERT: zone Z2 predicted crowd_count=119.8 at 2025-08-29 02:01:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,260 WARNING ALERT: zone Z2 predicted crowd_count=120.2 at 2025-08-29 02:02:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,260 WARNING ALERT: zone Z2 predicted crowd_count=120.6 at 2025-08-29 02:03:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,260 WARNING ALERT: zone Z2 predicted crowd_count=121.0 at 2025-08-29 02:04:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,261 WARNING ALERT: zone Z2 predicted crowd_count=121.4 at 2025-08-29 02:05:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,261 INFO Zone Z2: predictions for next 6 steps: [119.41815298411102, 119.82745562221153, 120.24372247387727, 120.64304974873437, 121.02655205683648, 121.3935411249439]
+2025-08-29 20:03:32,261 INFO Failed generating plot for zone Z2: plot_predictions() got an unexpected keyword argument 'threshold_override'
+2025-08-29 20:03:32,266 WARNING ALERT: zone Z3 predicted crowd_count=114.7 at 2025-08-29 02:00:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,266 WARNING ALERT: zone Z3 predicted crowd_count=114.5 at 2025-08-29 02:01:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,266 WARNING ALERT: zone Z3 predicted crowd_count=114.4 at 2025-08-29 02:02:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,266 WARNING ALERT: zone Z3 predicted crowd_count=114.3 at 2025-08-29 02:03:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,267 WARNING ALERT: zone Z3 predicted crowd_count=114.1 at 2025-08-29 02:04:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,267 WARNING ALERT: zone Z3 predicted crowd_count=114.0 at 2025-08-29 02:05:00 exceeds threshold=100. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:03:32,267 INFO Zone Z3: predictions for next 6 steps: [114.6601025228707, 114.51844924087774, 114.37603306506094, 114.25217426971281, 114.1334843739877, 114.01985739124831]
+2025-08-29 20:03:32,267 INFO Failed generating plot for zone Z3: plot_predictions() got an unexpected keyword argument 'threshold_override'
+2025-08-29 20:03:32,273 INFO Exported predictions to crowd_predictions.csv
+2025-08-29 20:08:40,543 WARNING ALERT: zone Z1 predicted crowd_count=126.0 at 2025-08-29 02:00:00 exceeds threshold=115. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,543 WARNING ALERT: zone Z1 predicted crowd_count=126.1 at 2025-08-29 02:01:00 exceeds threshold=115. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,544 WARNING ALERT: zone Z1 predicted crowd_count=126.2 at 2025-08-29 02:02:00 exceeds threshold=115. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,544 WARNING ALERT: zone Z1 predicted crowd_count=126.3 at 2025-08-29 02:03:00 exceeds threshold=115. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,544 WARNING ALERT: zone Z1 predicted crowd_count=126.3 at 2025-08-29 02:04:00 exceeds threshold=115. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,545 WARNING ALERT: zone Z1 predicted crowd_count=126.4 at 2025-08-29 02:05:00 exceeds threshold=115. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,545 INFO Zone Z1: predictions for next 6 steps: [126.0360149197805, 126.14821362527242, 126.20504644164836, 126.2586945041201, 126.31460720289053, 126.3699961968907]
+2025-08-29 20:08:40,942 WARNING ALERT: zone Z2 predicted crowd_count=119.4 at 2025-08-29 02:00:00 exceeds threshold=110. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,942 WARNING ALERT: zone Z2 predicted crowd_count=119.8 at 2025-08-29 02:01:00 exceeds threshold=110. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,942 WARNING ALERT: zone Z2 predicted crowd_count=120.2 at 2025-08-29 02:02:00 exceeds threshold=110. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,943 WARNING ALERT: zone Z2 predicted crowd_count=120.6 at 2025-08-29 02:03:00 exceeds threshold=110. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,943 WARNING ALERT: zone Z2 predicted crowd_count=121.0 at 2025-08-29 02:04:00 exceeds threshold=110. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,943 WARNING ALERT: zone Z2 predicted crowd_count=121.4 at 2025-08-29 02:05:00 exceeds threshold=110. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:40,943 INFO Zone Z2: predictions for next 6 steps: [119.41815298411102, 119.82745562221153, 120.24372247387727, 120.64304974873437, 121.02655205683648, 121.3935411249439]
+2025-08-29 20:08:41,116 WARNING ALERT: zone Z3 predicted crowd_count=114.7 at 2025-08-29 02:00:00 exceeds threshold=105. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:41,116 WARNING ALERT: zone Z3 predicted crowd_count=114.5 at 2025-08-29 02:01:00 exceeds threshold=105. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:41,116 WARNING ALERT: zone Z3 predicted crowd_count=114.4 at 2025-08-29 02:02:00 exceeds threshold=105. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:41,116 WARNING ALERT: zone Z3 predicted crowd_count=114.3 at 2025-08-29 02:03:00 exceeds threshold=105. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:41,117 WARNING ALERT: zone Z3 predicted crowd_count=114.1 at 2025-08-29 02:04:00 exceeds threshold=105. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:41,117 WARNING ALERT: zone Z3 predicted crowd_count=114.0 at 2025-08-29 02:05:00 exceeds threshold=105. Suggestion: deploy signages, redirect traffic, open alternate gates.
+2025-08-29 20:08:41,117 INFO Zone Z3: predictions for next 6 steps: [114.6601025228707, 114.51844924087774, 114.37603306506094, 114.25217426971281, 114.1334843739877, 114.01985739124831]
+2025-08-29 20:08:41,296 INFO Exported predictions to crowd_predictions.csv
